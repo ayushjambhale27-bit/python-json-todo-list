@@ -1,0 +1,29 @@
+SESSION OUTPUT — JSON TO-DO LIST
+
+Command:
+python todo.py add "Complete Python assignment"
+
+Output:
+Added task: "Complete Python assignment"
+
+Command:
+python todo.py list
+
+Output:
+Your to-do list:
+1. [ ] Complete Python assignment
+
+Command:
+python todo.py done 1
+
+Output:
+Completed task 1: "Complete Python assignment"
+
+Command:
+python todo.py list
+
+Output:
+Your to-do list:
+1. [x] Complete Python assignment
+
+This session demonstrates adding, listing, and completing a task.
